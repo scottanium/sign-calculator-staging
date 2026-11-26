@@ -1,0 +1,32 @@
+{
+  "name": "Sun, Moon & Rising — Sign Calculator",
+  "short_name": "Sign Calculator",
+  "description": "Calculate someone's Sun, Moon, and Rising signs from their birth date, time, and place. Works offline in any browser.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#070913",
+  "theme_color": "#070913",
+  "lang": "en",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
